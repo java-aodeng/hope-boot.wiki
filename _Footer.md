@@ -1,26 +1,8 @@
-Hope-boot的诞生离不开下面这些项目（取之开源，用之开源）：
+# 简介
 
-- [Spring Boot](https://github.com/spring-projects/spring-boot)：核心框架
-- [Apache Shiro](https://github.com/apache/shiro)：权限框架
-- [Redis](https://github.com/antirez/redis)：缓存框架
-- [Thymeleaf](https://github.com/thymeleaf/thymeleaf)：模板引擎
-- [MyBatis](https://github.com/mybatis/mybatis-3)：用于Java的MyBatis SQL Mapper框架
-- [jpa](https://github.com/spring-projects/spring-data-jpa)：我也不知道为什么要把这个加上
-- [PageHelper](https://github.com/pagehelper/Mybatis-PageHelper)：分页插件
-- [tk.mybatis](https://github.com/abel533/Mapper)：通用Mapper
-- [alibaba/druid](https://github.com/alibaba/druid)：数据库连接池
-- [alibaba/fastjson](https://github.com/alibaba/fastjson)：用于Java的快速JSON解析器/生成器
-- [Apache Maven](https://maven.apache.org/):依赖管理
-- [shiro-redis](https://github.com/alexxiyang/shiro-redis)：一个可以由shiro使用的redis缓存工具
-- [Lombok](https://www.projectlombok.org/)：让代码更简洁
-- [Hutool](https://github.com/looly/hutool)：一个Java工具包，也只是一个工具包，它帮助我们简化每一行代码，减少每一个方法，让Java语言也可以“甜甜的”
-- [Bootstrap](https://github.com/twbs/bootstrap.git)：使用最广泛的前端 ui 框架
-- [JQuery](https://github.com/jquery/jquery.git)：使用最广泛的 JavaScript 框架
-- [Layer](https://github.com/sentsin/layer.git)：弹出层组件
-- [kaptcha](https://github.com/penggle/kaptcha)：Google验证码
-- [jrebel](https://zeroturnaround.com/software/jrebel/)：热部署
-- [swagger](https://github.com/swagger-api/swagger-ui)：Swagger（丝袜哥）是世界上最流行的 API 表达工具。
-- [flyway](https://github.com/flyway/flyway)：Flyway by Boxfuse • Database Migrations Made Easy.
-- [xxl-sso](https://github.com/xuxueli/xxl-sso/)：A distributed single-sign-on framework.
-- [xxl-code](https://github.com/xuxueli/xxl-code-generator/)：A code generator for "controller/service/dao/mybatis/model" layer.
-- [quartz](http://www.quartz-scheduler.org/)：定时任务
+>基于𝓢𝓹𝓻𝓲𝓷𝓰 𝓑𝓸𝓸𝓽开发的一款现代化后台管理系统
+
+> 基于Spring Boot 2.x开发 整合：Spring Boot 2.x/Apache Shiro+JWT/Spring Data JPA+Mybatis+Tk.Mybatis+PageHelper/Redis/Flyway/Swagger/SSO/Thymeleaf 动态权限管理 AES+MD5+盐加解密 代码生成 日志记录 Google验证码登录 单点登录 定时任务 项目地址：https://github.com/hope-for/hope-boot 主语言[java]
+
+> 这是我的第一个开源作品，欢迎star。第二个开源作品地址：https://github.com/hope-for/hope-cloud
+------------------------------
